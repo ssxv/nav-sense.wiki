@@ -1,5 +1,3 @@
-# nav-sense Wiki
-
 **nav-sense** is a lightweight TypeScript library that provides simple keyboard navigation functionality for web applications. It enables users to navigate through focusable elements using Tab, Shift+Tab, and Enter keys while intelligently handling element visibility, obstruction, and dynamic DOM changes.
 
 ## Table of Contents
