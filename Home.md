@@ -103,15 +103,15 @@ init({
 
 #### `boundarySelectors?: string[]`
 
-Defines boundary elements for scrollable container traversal.
+Ids (without #) of the boundary elements for scrollable container traversal.
 
-**Default:** `['#__layout', 'body']`
+**Default:** `['__layout']`
 
 **Example:**
 
 ```typescript
 init({
-  boundarySelectors: ['#app', '.modal-container', 'body']
+  boundarySelectors: ['app', 'modal-container']
 });
 ```
 
